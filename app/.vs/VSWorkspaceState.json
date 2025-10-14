@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\app",
+    "\\app\\Data",
+    "\\app\\demandeur",
+    "\\app\\demandeur\\Controllers",
+    "\\app\\demandeur\\DTOs",
+    "\\app\\employeur",
+    "\\app\\employeur\\Controllers",
+    "\\app\\employeur\\DTOs",
+    "\\app\\employeur\\Models"
+  ],
+  "SelectedNode": "\\app.sln",
+  "PreviewInSolutionExplorer": false
+}

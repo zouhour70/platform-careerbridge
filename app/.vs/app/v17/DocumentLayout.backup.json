@@ -1,0 +1,713 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\demandeur\\dtos\\candidatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\demandeur\\dtos\\candidatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\Migrations\\20250922205303_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app\\Migrations\\20250922205303_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\uploads\\520ffcbf-097f-462b-944a-b7568ad20e2d.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\uploads\\520ffcbf-097f-462b-944a-b7568ad20e2d.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\uploads\\aa6cea9c-4b59-4100-ae76-2e889c60f24c.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\uploads\\aa6cea9c-4b59-4100-ae76-2e889c60f24c.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\uploads\\02f4b9fd-20ec-47a7-a015-e32b7dd5a2c1.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\uploads\\02f4b9fd-20ec-47a7-a015-e32b7dd5a2c1.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\models\\administrateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\models\\administrateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\employeur\\models\\souscategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\employeur\\models\\souscategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\employeur\\models\\recruteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\employeur\\models\\recruteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\employeur\\models\\offre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\employeur\\models\\offre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\employeur\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\employeur\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\employeur\\models\\candidature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\employeur\\models\\candidature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\employeur\\dtos\\updatecandidaturestatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\employeur\\dtos\\updatecandidaturestatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\employeur\\dtos\\souscategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\employeur\\dtos\\souscategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\employeur\\dtos\\recruteurdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\employeur\\dtos\\recruteurdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\employeur\\dtos\\offredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\employeur\\dtos\\offredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\employeur\\dtos\\offrecandidatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\employeur\\dtos\\offrecandidatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\employeur\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\employeur\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\employeur\\dtos\\candidaturedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\employeur\\dtos\\candidaturedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\employeur\\dtos\\candidaturedetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\employeur\\dtos\\candidaturedetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\employeur\\dtos\\candidatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\employeur\\dtos\\candidatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\employeur\\controllers\\souscategoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\employeur\\controllers\\souscategoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\employeur\\controllers\\recruteurscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\employeur\\controllers\\recruteurscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\employeur\\controllers\\ofrrecontrollercs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\employeur\\controllers\\ofrrecontrollercs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\employeur\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\employeur\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\employeur\\controllers\\candidaturescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\employeur\\controllers\\candidaturescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\dtos\\registerrecruteurdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\dtos\\registerrecruteurdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\dtos\\registercandidatstep3dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\dtos\\registercandidatstep3dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\dtos\\registercandidatstep2dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\dtos\\registercandidatstep2dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\dtos\\registercandidatstep1dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\dtos\\registercandidatstep1dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\dtos\\registercandidatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\dtos\\registercandidatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\dtos\\administrateurdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\dtos\\administrateurdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\demandeur\\models\\candidat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\demandeur\\models\\candidat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\demandeur\\controllers\\candidatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\demandeur\\controllers\\candidatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\controller\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\controller\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\controller\\administrateurcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\controller\\administrateurcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|c:\\users\\msi\\desktop\\stage_ouvrier\\plateforme de stages it\\app\\app\\app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CCA72375-37A6-439C-8390-37B06AB28154}|app\\app.csproj|solutionrelative:app\\app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 38,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "520ffcbf-097f-462b-944a-b7568ad20e2d.png - PNG [900x512, 4 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\uploads\\520ffcbf-097f-462b-944a-b7568ad20e2d.png",
+              "RelativeDocumentMoniker": "app\\uploads\\520ffcbf-097f-462b-944a-b7568ad20e2d.png",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\uploads\\520ffcbf-097f-462b-944a-b7568ad20e2d.png - PNG [900x512, 4 bit, PNG]",
+              "RelativeToolTip": "app\\uploads\\520ffcbf-097f-462b-944a-b7568ad20e2d.png - PNG [900x512, 4 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-09-26T11:25:12.026Z",
+              "EditorCaption": " - PNG [900x512, 4 bit, PNG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "aa6cea9c-4b59-4100-ae76-2e889c60f24c.png - PNG [652x382, 32 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\uploads\\aa6cea9c-4b59-4100-ae76-2e889c60f24c.png",
+              "RelativeDocumentMoniker": "app\\uploads\\aa6cea9c-4b59-4100-ae76-2e889c60f24c.png",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\uploads\\aa6cea9c-4b59-4100-ae76-2e889c60f24c.png - PNG [652x382, 32 bit, PNG]",
+              "RelativeToolTip": "app\\uploads\\aa6cea9c-4b59-4100-ae76-2e889c60f24c.png - PNG [652x382, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-09-26T10:47:53.783Z",
+              "EditorCaption": " - PNG [652x382, 32 bit, PNG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "02f4b9fd-20ec-47a7-a015-e32b7dd5a2c1.png - PNG [1024x1024, 24 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\uploads\\02f4b9fd-20ec-47a7-a015-e32b7dd5a2c1.png",
+              "RelativeDocumentMoniker": "app\\uploads\\02f4b9fd-20ec-47a7-a015-e32b7dd5a2c1.png",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\uploads\\02f4b9fd-20ec-47a7-a015-e32b7dd5a2c1.png - PNG [1024x1024, 24 bit, PNG]",
+              "RelativeToolTip": "app\\uploads\\02f4b9fd-20ec-47a7-a015-e32b7dd5a2c1.png - PNG [1024x1024, 24 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-09-25T20:25:32.102Z",
+              "EditorCaption": " - PNG [1024x1024, 24 bit, PNG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "app\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\Properties\\launchSettings.json",
+              "RelativeToolTip": "app\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-23T21:48:38.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20250922205303_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\Migrations\\20250922205303_InitialCreate.cs",
+              "RelativeDocumentMoniker": "app\\Migrations\\20250922205303_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\Migrations\\20250922205303_InitialCreate.cs",
+              "RelativeToolTip": "app\\Migrations\\20250922205303_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T22:04:13.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "app\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\appsettings.Development.json",
+              "RelativeToolTip": "app\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-22T21:22:10.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\appsettings.json",
+              "RelativeDocumentMoniker": "app\\appsettings.json",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\appsettings.json",
+              "RelativeToolTip": "app\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-22T20:44:38.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\Program.cs",
+              "RelativeDocumentMoniker": "app\\Program.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\Program.cs",
+              "RelativeToolTip": "app\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T19:26:22.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Administrateur.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\Models\\Administrateur.cs",
+              "RelativeDocumentMoniker": "app\\Models\\Administrateur.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\Models\\Administrateur.cs",
+              "RelativeToolTip": "app\\Models\\Administrateur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:18:59.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SousCategory.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Models\\SousCategory.cs",
+              "RelativeDocumentMoniker": "app\\employeur\\Models\\SousCategory.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Models\\SousCategory.cs",
+              "RelativeToolTip": "app\\employeur\\Models\\SousCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:18:41.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Recruteur.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Models\\Recruteur.cs",
+              "RelativeDocumentMoniker": "app\\employeur\\Models\\Recruteur.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Models\\Recruteur.cs",
+              "RelativeToolTip": "app\\employeur\\Models\\Recruteur.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAADwvyIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:18:22.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Offre.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Models\\Offre.cs",
+              "RelativeDocumentMoniker": "app\\employeur\\Models\\Offre.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Models\\Offre.cs",
+              "RelativeToolTip": "app\\employeur\\Models\\Offre.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwBgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:18:08.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "app\\employeur\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Models\\Category.cs",
+              "RelativeToolTip": "app\\employeur\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:17:56.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Candidature.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Models\\Candidature.cs",
+              "RelativeDocumentMoniker": "app\\employeur\\Models\\Candidature.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Models\\Candidature.cs",
+              "RelativeToolTip": "app\\employeur\\Models\\Candidature.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:17:44.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UpdateCandidatureStatusDTO.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\DTOs\\UpdateCandidatureStatusDTO.cs",
+              "RelativeDocumentMoniker": "app\\employeur\\DTOs\\UpdateCandidatureStatusDTO.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\DTOs\\UpdateCandidatureStatusDTO.cs",
+              "RelativeToolTip": "app\\employeur\\DTOs\\UpdateCandidatureStatusDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:17:23.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SousCategoryDTO.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\DTOs\\SousCategoryDTO.cs",
+              "RelativeDocumentMoniker": "app\\employeur\\DTOs\\SousCategoryDTO.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\DTOs\\SousCategoryDTO.cs",
+              "RelativeToolTip": "app\\employeur\\DTOs\\SousCategoryDTO.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:17:13.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RecruteurDTO.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\DTOs\\RecruteurDTO.cs",
+              "RelativeDocumentMoniker": "app\\employeur\\DTOs\\RecruteurDTO.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\DTOs\\RecruteurDTO.cs",
+              "RelativeToolTip": "app\\employeur\\DTOs\\RecruteurDTO.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:16:47.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OffreDTO.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\DTOs\\OffreDTO.cs",
+              "RelativeDocumentMoniker": "app\\employeur\\DTOs\\OffreDTO.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\DTOs\\OffreDTO.cs",
+              "RelativeToolTip": "app\\employeur\\DTOs\\OffreDTO.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAcwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:16:35.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "OffreCandidatDTO.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\DTOs\\OffreCandidatDTO.cs",
+              "RelativeDocumentMoniker": "app\\employeur\\DTOs\\OffreCandidatDTO.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\DTOs\\OffreCandidatDTO.cs",
+              "RelativeToolTip": "app\\employeur\\DTOs\\OffreCandidatDTO.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:16:24.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CategoryDTO.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\DTOs\\CategoryDTO.cs",
+              "RelativeDocumentMoniker": "app\\employeur\\DTOs\\CategoryDTO.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\DTOs\\CategoryDTO.cs",
+              "RelativeToolTip": "app\\employeur\\DTOs\\CategoryDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:16:13.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CandidatureDTO.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\DTOs\\CandidatureDTO.cs",
+              "RelativeDocumentMoniker": "app\\employeur\\DTOs\\CandidatureDTO.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\DTOs\\CandidatureDTO.cs",
+              "RelativeToolTip": "app\\employeur\\DTOs\\CandidatureDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:16:02.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CandidatureDetailsDTO.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\DTOs\\CandidatureDetailsDTO.cs",
+              "RelativeDocumentMoniker": "app\\employeur\\DTOs\\CandidatureDetailsDTO.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\DTOs\\CandidatureDetailsDTO.cs",
+              "RelativeToolTip": "app\\employeur\\DTOs\\CandidatureDetailsDTO.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:15:52.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CandidatDTO.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\DTOs\\CandidatDTO.cs",
+              "RelativeDocumentMoniker": "app\\employeur\\DTOs\\CandidatDTO.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\DTOs\\CandidatDTO.cs",
+              "RelativeToolTip": "app\\employeur\\DTOs\\CandidatDTO.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAzwA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:15:41.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SousCategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Controllers\\SousCategoriesController.cs",
+              "RelativeDocumentMoniker": "app\\employeur\\Controllers\\SousCategoriesController.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Controllers\\SousCategoriesController.cs",
+              "RelativeToolTip": "app\\employeur\\Controllers\\SousCategoriesController.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAAAIoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:15:27.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RecruteursController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Controllers\\RecruteursController.cs",
+              "RelativeDocumentMoniker": "app\\employeur\\Controllers\\RecruteursController.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Controllers\\RecruteursController.cs",
+              "RelativeToolTip": "app\\employeur\\Controllers\\RecruteursController.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAwwAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:15:16.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "OfrreControllercs.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Controllers\\OfrreControllercs.cs",
+              "RelativeDocumentMoniker": "app\\employeur\\Controllers\\OfrreControllercs.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Controllers\\OfrreControllercs.cs",
+              "RelativeToolTip": "app\\employeur\\Controllers\\OfrreControllercs.cs",
+              "ViewState": "AgIAAPEAAAAAAAAAAIA5wPwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:15:03.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "app\\employeur\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "app\\employeur\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:14:51.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CandidaturesController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Controllers\\CandidaturesController.cs",
+              "RelativeDocumentMoniker": "app\\employeur\\Controllers\\CandidaturesController.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\employeur\\Controllers\\CandidaturesController.cs",
+              "RelativeToolTip": "app\\employeur\\Controllers\\CandidaturesController.cs",
+              "ViewState": "AgIAAB0BAAAAAAAAAAAmwCIBAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:14:40.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RegisterRecruteurDTO.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\DTOs\\RegisterRecruteurDTO.cs",
+              "RelativeDocumentMoniker": "app\\DTOs\\RegisterRecruteurDTO.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\DTOs\\RegisterRecruteurDTO.cs",
+              "RelativeToolTip": "app\\DTOs\\RegisterRecruteurDTO.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA+wBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:13:40.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RegisterCandidatStep3DTO.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\DTOs\\RegisterCandidatStep3DTO.cs",
+              "RelativeDocumentMoniker": "app\\DTOs\\RegisterCandidatStep3DTO.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\DTOs\\RegisterCandidatStep3DTO.cs",
+              "RelativeToolTip": "app\\DTOs\\RegisterCandidatStep3DTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:13:28.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RegisterCandidatStep2DTO.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\DTOs\\RegisterCandidatStep2DTO.cs",
+              "RelativeDocumentMoniker": "app\\DTOs\\RegisterCandidatStep2DTO.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\DTOs\\RegisterCandidatStep2DTO.cs",
+              "RelativeToolTip": "app\\DTOs\\RegisterCandidatStep2DTO.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:13:16.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RegisterCandidatStep1DTO.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\DTOs\\RegisterCandidatStep1DTO.cs",
+              "RelativeDocumentMoniker": "app\\DTOs\\RegisterCandidatStep1DTO.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\DTOs\\RegisterCandidatStep1DTO.cs",
+              "RelativeToolTip": "app\\DTOs\\RegisterCandidatStep1DTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:13:02.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "RegisterCandidatDTO.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\DTOs\\RegisterCandidatDTO.cs",
+              "RelativeDocumentMoniker": "app\\DTOs\\RegisterCandidatDTO.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\DTOs\\RegisterCandidatDTO.cs",
+              "RelativeToolTip": "app\\DTOs\\RegisterCandidatDTO.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAuwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:12:51.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "LoginResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\DTOs\\LoginResponseDTO.cs",
+              "RelativeDocumentMoniker": "app\\DTOs\\LoginResponseDTO.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\DTOs\\LoginResponseDTO.cs",
+              "RelativeToolTip": "app\\DTOs\\LoginResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:12:39.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\DTOs\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "app\\DTOs\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\DTOs\\LoginDTO.cs",
+              "RelativeToolTip": "app\\DTOs\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:12:27.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AdministrateurDto.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\DTOs\\AdministrateurDto.cs",
+              "RelativeDocumentMoniker": "app\\DTOs\\AdministrateurDto.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\DTOs\\AdministrateurDto.cs",
+              "RelativeToolTip": "app\\DTOs\\AdministrateurDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:12:07.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Candidat.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\demandeur\\Models\\Candidat.cs",
+              "RelativeDocumentMoniker": "app\\demandeur\\Models\\Candidat.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\demandeur\\Models\\Candidat.cs",
+              "RelativeToolTip": "app\\demandeur\\Models\\Candidat.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAA7wEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:11:46.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CandidatDTO.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\demandeur\\DTOs\\CandidatDTO.cs",
+              "RelativeDocumentMoniker": "app\\demandeur\\DTOs\\CandidatDTO.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\demandeur\\DTOs\\CandidatDTO.cs",
+              "RelativeToolTip": "app\\demandeur\\DTOs\\CandidatDTO.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAwwCMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:11:17.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CandidatController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\demandeur\\Controllers\\CandidatController.cs",
+              "RelativeDocumentMoniker": "app\\demandeur\\Controllers\\CandidatController.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\demandeur\\Controllers\\CandidatController.cs",
+              "RelativeToolTip": "app\\demandeur\\Controllers\\CandidatController.cs",
+              "ViewState": "AgIAANgAAAAAAAAAAAAYwMcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:10:59.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "app\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "app\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAIwDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:10:05.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\Controller\\AuthController.cs",
+              "RelativeDocumentMoniker": "app\\Controller\\AuthController.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\Controller\\AuthController.cs",
+              "RelativeToolTip": "app\\Controller\\AuthController.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAgwKkBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:09:46.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AdministrateurController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\Controller\\AdministrateurController.cs",
+              "RelativeDocumentMoniker": "app\\Controller\\AdministrateurController.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\Controller\\AdministrateurController.cs",
+              "RelativeToolTip": "app\\Controller\\AdministrateurController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAhwCgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T18:09:28.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "app.csproj",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\app.csproj",
+              "RelativeDocumentMoniker": "app\\app.csproj",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\stage_ouvrier\\Plateforme de Stages IT\\app\\app\\app.csproj",
+              "RelativeToolTip": "app\\app.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-22T18:04:26.016Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
